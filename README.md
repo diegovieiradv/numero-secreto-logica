@@ -9,3 +9,7 @@ Abra [index.html](index.html) para ver o esboço da tela. A maior parte da lógi
 ## Escopo e aprendizado
 
 O objetivo desta etapa foi praticar variáveis, laços e condicionais antes de conectar a lógica ao DOM.
+
+## Evolução do exercício
+
+Depois desta etapa, veja a [versão com DOM](https://github.com/diegovieiradv/numero-secreto-dom) e o [Número Secreto](https://github.com/diegovieiradv/project-secret-number).
